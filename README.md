@@ -165,26 +165,15 @@ gabriel@zambe:~$ _
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ZambePy&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=7c5cff&text_color=c9d1d9&ring_color=ff2bd6&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZambePy&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9&langs_count=6" alt="Top Languages" />
+<img width="49%" src="https://raw.githubusercontent.com/ZambePy/ZambePy/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+<img width="49%" src="https://raw.githubusercontent.com/ZambePy/ZambePy/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas" />
+
+<img width="49%" src="https://raw.githubusercontent.com/ZambePy/ZambePy/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositórios por linguagem" />
+<img width="49%" src="https://raw.githubusercontent.com/ZambePy/ZambePy/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Horário mais produtivo" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=ZambePy&hide_border=true&background=0d1117&stroke=7c5cff&ring=00f0ff&fire=ff2bd6&currStreakLabel=00f0ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZambePy&bg_color=0d1117&color=00f0ff&line=7c5cff&point=ff2bd6&area=true&area_color=7c5cff&hide_border=true" alt="Activity Graph" width="100%" />
-
-</div>
-
-<br/>
-
-## `// TROFÉUS`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ZambePy&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="GitHub Trophies" />
 
 </div>
 
@@ -227,7 +216,7 @@ gabriel@zambe:~$ _
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=&fontSize=0" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:7c5cff,100:ff2bd6&height=120&section=footer" width="100%" alt="" />
 
 <sub><code>// "A tecnologia só importa quando devolve autonomia às pessoas."</code></sub>
 
